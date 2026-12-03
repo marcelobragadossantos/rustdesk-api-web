@@ -23,7 +23,7 @@
     "@element-plus/icons": "0.0.11",
     "@vitejs/plugin-vue": "5.2.1",
     "dotenv": "^10.0.0",
-    "qs": "^6.10.2",
+    "qs": "^6.16.1",
     "sass": "^1.43.4",
     "sass-loader": "^12.3.0",
     "ts-proto": "^1.141.1",
